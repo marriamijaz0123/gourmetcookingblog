@@ -1,0 +1,20 @@
+# IDEs and Editors
+.vscode/
+
+# Local configuration
+custom.ini
+
+# Database (We push the schema/seed files instead)
+database/blog.sqlite
+
+# Uploaded images
+public/assets/images/*
+!public/assets/images/.gitkeep
+!public/assets/images/logo.png
+!public/assets/images/pancakes.png
+!public/assets/images/carbonara.png
+!public/assets/images/macarons.png
+
+# System files
+.DS_Store
+Thumbs.db
